@@ -1,37 +1,37 @@
 /* Genererad från content.json med node build-content.cjs. */
 const CONTENT = {
-  "version": "1.0.0",
+  "version": "1.1.0",
   "role": "Departementet för transport och tillåten förflyttning",
   "questions": [
     {
       "id": "depot",
-      "text": "Depåerna går med förlust. Vem ska ta över dem?",
+      "text": "Depån ska säljas. Vem får köpa den?",
       "follow": "ownership",
-      "next": "Vem ska få bestämma på depån?"
+      "next": "Och de som jobbar där?"
     },
     {
       "id": "uniform",
-      "text": "En förare vill byta namn och slippa uniformen. Vad svarar du?",
+      "text": "Föraren vill välja kläder själv. Vad säger du?",
       "follow": "name",
-      "next": "Och om resenärerna klagar på förändringen?"
+      "next": "Resenärerna kräver att föraren byts ut. Och nu?"
     },
     {
       "id": "strike",
-      "text": "Förarna strejkar inför nationaldagen. Vad gör du först?",
+      "text": "Förarna strejkar inför nationaldagen. Ditt första drag?",
       "follow": "deal",
-      "next": "Vilket villkor vägrar du släppa?"
+      "next": "Vad får inte förhandlas bort?"
     },
     {
       "id": "plan",
-      "text": "Tidtabellen är godkänd men ingen buss kommer. Vad gör du?"
+      "text": "Bussen finns bara i tidtabellen. Vad gör du?"
     },
     {
       "id": "village",
-      "text": "Sista bussen till byn kostar mer än biljetterna ger. Ska den gå?"
+      "text": "Bybussen går med förlust. Vad ska bort?"
     },
     {
       "id": "credit",
-      "text": "Din kollega tar äran för ditt förslag på TV. Hur reagerar du?"
+      "text": "Kollegan stjäl din reform i direktsändning. Vad gör du?"
     }
   ],
   "people": [
@@ -44,50 +44,50 @@ const CONTENT = {
         "Ledde trafikförvaltningen i elva år. Samlade fem depåers inköp i ett offentligt bolag.",
         "Behöll den olönsamma söndagsturen till bruket. Krävde samtidigt att samtliga förare skulle bära regionens gamla tjänstemössa."
       ],
-      "letter": "En resenär ska veta vad staten lovar, oavsett vad resenären tjänar. På mitt kontor börjar dagen med samma avgångslista som på min fars. Numera stämmer den oftare.",
+      "letter": "Ingen ska bli strandsatt för att plånboken är tom. Hos mig går sista bussen efter kvällsandakten, även sedan kyrkan stängde.",
       "answers": {
         "depot": [
-          "De ska ligga i samma offentliga bolag. Jag vill kunna följa en reservdel från beställning till buss, och ingen verkstad ska få välja bort de fordon som är dyra att laga.",
+          "Ingen. Staten ska inte behöva hyra tillbaka sin egen skiftnyckel.",
           3,
           "Brynens inre delar närmar sig varandra. Munnen är lätt öppen."
         ],
         "ownership": [
-          "Verkstadschefen inom den fastställda planen. Förarna ska rapportera fel, inte behöva förhandla om vem som äger domkraften. Avsteg ska gå att överklaga också när chefen har rätt.",
+          "De blir kvar. Chefen måste lära upp någon i att vara oersättlig.",
           0,
           "Blicken ligger stilla. Läpparna är avslappnade."
         ],
         "uniform": [
-          "Namnet får personalregistret hantera. Men mössan behåller vi. Föraren företräder en tjänst som fanns före oss och ska finnas efter oss; då kan man tåla att se ut som sin företrädare.",
+          "Uniformen stannar. Folk ska känna igen överheten, även när den kör fel.",
           2,
           "Ögonbrynen sänks och läpparna pressas samman."
         ],
         "name": [
-          "Man får vänja sig vid namnet. Det är fortfarande samma förare. Men jag tänker inte byta skyltar och tjänstetecken varje gång tidsandan får nya intressen.",
+          "Vi har ett reglemente. Missnöje blir inte en merit för att det är folkligt.",
           2,
           "Ögonbrynen ligger lågt. Munnen är sluten."
         ],
         "strike": [
-          "Jag kallar in förarnas ombud och tar fram det avtal vi faktiskt har skrivit under. Om staten brutit mot vilotiden ska vi rätta det innan vi ber någon köra en meter för fosterlandet.",
+          "Jag följer avtalet. Fosterlandet har aldrig betalat en timmes övertid.",
           0,
           "Ögonen är riktade rakt fram. Mungiporna varken höjs eller sänks."
         ],
         "deal": [
-          "Vilotiden ska vara lika på alla depåer, också på den som klarar sig utan. Annars belönar vi den chef som är bäst på att göra trötta människor svåra att räkna.",
+          "Rasterna. En död förare får inte räknas som permanent utvilad.",
           3,
           "Pannan veckas svagt. Blicken stannar kvar."
         ],
         "plan": [
-          "Jag vill se var den första turen föll bort. Har någon signerat en avgång utan buss ska den raden rättas och ansvaret skrivas dit. En ny tidtabell hjälper inte om vi fortsätter bokföra tom luft.",
+          "Jag utfärdar intyg. Ingen ska bli övergiven av staten utan dokumentation.",
           2,
           "Blicken är stadig och läpparna hålls tätt ihop."
         ],
         "village": [
-          "Ja. Resenären i byn betalar också skatt när hon handlar i staden. Jag vill redovisa kostnaden öppet, så att nästa besparing inte kan gömma sig i en inställd avgång.",
+          "Direktörens tjänstebil. Då blir bybussen plötsligt en ledningsfråga.",
           0,
           "Ansiktet är stilla. Blicken möter din."
         ],
         "credit": [
-          "Jag skickar honom originalprotokollet och ber att nästa utsändning rättas. Mitt namn är inte viktigt nog för ett gräl, men protokollet får inte bli fel bara för att någon ser bra ut i TV.",
+          "Han får äran. Jag ser till att han skriver under ansvaret också.",
           1,
           "Bryn höjs en aning. Ett kort leende syns."
         ]
@@ -105,47 +105,47 @@ const CONTENT = {
       "letter": "Låt utförarna tävla om uppdraget och resenärerna välja hur de lever. Jag har öppnat linjer som andra ansåg omöjliga. För det mesta behövde vi bara hitta någon som ville stå för invigningen.",
       "answers": {
         "depot": [
-          "Låt företagen lämna anbud var för sig. Staten ska köpa fungerande bussar, inte ärva varenda trasig lyft. Jag känner flera som kan börja innan den nuvarande chefen hunnit beställa avskedstårtan.",
+          "Mitt gamla bolag. De behöver bara veta priset innan det blir offentligt.",
           1,
           "Ögonen öppnas något och ett litet leende syns."
         ],
         "ownership": [
-          "Den som investerat ska bestämma. Men förarna får gärna köpa in sig; ägare som också kör kan spara in ett helt lager arbetsledning. Jag kan ordna finansieringen mot en mindre andel.",
+          "De får köpa aktier. Då blir övertiden ett ägaransvar.",
           1,
           "Bryn höjs. Leendet ligger kvar."
         ],
         "uniform": [
-          "Låt föraren välja båda. Vi kan kräva körkort och en ren buss utan att förvalta folks garderober. Ett nytt namn kostar oss en namnbricka; en förlorad förare kostar betydligt mer.",
+          "Föraren väljer. Jag avskedar inte billig arbetskraft för att roa dyra moralister.",
           0,
           "Blicken är lugn. Munnen är avslappnad."
         ],
         "name": [
-          "Jag erbjuder dem nästa avgång. De köper en resa, inte rätten att bestämma över den som kör. Däremot vill jag veta om klagomålen får dem att välja ett annat bolag.",
+          "Jag inför klagomålsavgift. Äntligen en kundgrupp som aldrig blir nöjd.",
           3,
           "Brynens inre delar höjs lite och munnen öppnas på glänt."
         ],
         "strike": [
-          "Jag vill veta vilka depåer som redan betalar bättre. De kan få ta extraturerna, om vi låter avtalen löpa lite längre. Jag har alltid varit för anständiga löner hos dem som kan leverera.",
+          "Underleverantörerna. Fosterlandskärlek ingår i deras timpris, men bara tills kamerorna slocknar.",
           1,
           "Mungiporna höjs svagt. Ögonen är riktade mot dig."
         ],
         "deal": [
-          "De nya köravtalen måste vara tillräckligt långa för att investeringen ska löna sig. Mitt gamla bolag klarar redan lönekravet. Små konkurrenter får väl gå ihop om de vill vara med.",
+          "Mitt påslag. Patriotismen får underleverantören gärna bjuda på.",
           2,
           "Ögonbrynen sänks något. Leendet har försvunnit."
         ],
         "plan": [
-          "Jag ringer den som har en buss och erbjuder betalning per körd tur. Om kollegan kräver en försöksverksamhet kallar vi det en försöksverksamhet. Jag tänker inte förlora en fungerande lösning på dess namn.",
+          "Sälj månadskort. Folk betalar redan för att hoppas på pension.",
           0,
           "Ansiktet är stilla, med lätt isärdragna läppar."
         ],
         "village": [
-          "Inte som vanlig linje. Låt byn beställa en mindre bil och betala mellanskillnaden, eller hitta en butik som vill sponsra turen. Varför ska de som aldrig reser dit stå för resten?",
+          "Subventionen. Att vilja komma hem är inte samma sak som betalningsvilja.",
           3,
           "Pannan veckas svagt. Mungiporna dras en aning nedåt."
         ],
         "credit": [
-          "Då har vi åtminstone en kollega som redan har lovat att genomföra det. Jag gratulerar honom framför kameran och ber honom godkänna avtalet innan sändningen är slut.",
+          "Jag applåderar. Sedan skickar mitt bolag fakturan för genomförandet.",
           1,
           "Ögonbrynen höjs och ett litet leende syns."
         ]
@@ -160,50 +160,50 @@ const CONTENT = {
         "Öppnade den nedlagda brukslinjen med förare och resenärer som gemensamma ägare.",
         "Tog bort biljettspärrarna före förhandlingarna om taxan. Pengarna till reservdelar kom från försäljningen av spärrarna."
       ],
-      "letter": "De som kör och reser ska äga trafiken tillsammans. Jag söker inte uppdraget för att ge samma kö ett nytt nummer. I min förra verksamhet kunde man till slut gå rakt på bussen.",
+      "letter": "Mitt gamla chefskontor är väntrum nu. För första gången sitter folk där utan att bli uppsagda.",
       "answers": {
         "depot": [
-          "Förarna och resenärerna tillsammans. Vi flyttar över verktyg och fordon innan vi tillsätter en ny styrelse. Annars kommer styrelsen att börja med att utreda om överlåtelsen behövs.",
+          "Förarna. Staten har redan betalat chefen för att köra verksamheten i botten.",
           1,
           "Ögonbrynen höjs. Munnen breddas i ett litet leende."
         ],
         "ownership": [
-          "De som arbetar där, tillsammans med dem som behöver turerna. Staten ska stå för grundfinansieringen. Om det gamla bolaget kräver en köpeskilling får de redovisa hur mycket av depån de redan fått betalt för.",
+          "Förarna får nycklarna. Styrelsen får behålla konferensbordet om den bär ut det själv.",
           2,
           "Bryn ligger lågt. Läpparna pressas samman."
         ],
         "uniform": [
-          "Vi slänger uniformskravet. Föraren bestämmer sitt namn och sina kläder; resenärerna behöver känna igen hållplatsen. Jag vill inte bygga kollektivtrafik som börjar med att kollektivet granskar en människas kropp.",
+          "Föraren väljer kläder. Staten har redan lagt sig i vart alla ska.",
           2,
           "Blicken hålls rakt fram. Käken är spänd och munnen sluten."
         ],
         "name": [
-          "Då får de lämna klagomålet till mig, inte till föraren. Sedan tar vi bort den gamla blanketten där man kan ange att en anställd ser olämplig ut. Den gör ingen resa säkrare.",
+          "Vi byter ut klagomålsnämnden. De har ändå aldrig kunnat flytta något annat än personal.",
           0,
           "Ögonen ligger stilla. Läpparna slappnar av."
         ],
         "strike": [
-          "Jag ger förarna tillgång till depån och låter dem köra utan biljettkontroll under förhandlingen. Resenärerna kommer fram. Då får bolaget förklara varför konflikten måste lösas genom att stänga ute dem.",
+          "Jag slopar biljettkontrollen. Aktieägarna får också prova att bli utan inkomst.",
           1,
           "Bryn höjs och ett litet leende syns."
         ],
         "deal": [
-          "Förarnas rätt att stoppa ett farligt schema. Jag kan släppa en förhandlingsordning, men inte byta deras inflytande mot en flagga på varje buss.",
+          "Strejkkassan stannar hos förarna. Bolaget får betalt i applåder.",
           2,
           "Pannan stramas. Läpparna blir en smal linje."
         ],
         "plan": [
-          "Vi tar bort kravet att varje extratur ska godkännas av trafikledningen. Låt depåerna skicka bussarna dit kön finns och skriv om mandatet efteråt. En instans som bara kan säga nej behöver inte svara först.",
+          "Jag stänger trafikledningen. En stillastående buss behöver inte fler stopp.",
           3,
           "Brynens inre delar dras ihop. Munnen är lite öppen."
         ],
         "village": [
-          "Ja, utan extra avgift. Vi slår ihop byns skolskjuts med kvällsturen och låter resenärerna bestämma hållplatserna. Operatörens ensamrätt kan inte väga tyngre än människorna som blivit kvar.",
+          "Vinstkravet. Man ska inte behöva ligga i en kista för att samåka från byn.",
           0,
           "Blicken är lugn. Mungiporna varken höjs eller sänks."
         ],
         "credit": [
-          "Jag ber honom skriva under beslutet att avskaffa tillståndskontoret. Om han vägrar visar vi båda beskeden. Om han gör det får han gärna stå kvar i bild när vi bär ut kontorets dörr.",
+          "Jag låter honom inviga reformen. Sedan avskaffar jag invigningskontoret.",
           1,
           "Ögonen öppnas en aning. Ett kort leende syns."
         ]
