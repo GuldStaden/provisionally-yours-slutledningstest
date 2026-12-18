@@ -1,0 +1,17 @@
+# Provisionally Yours · slutledningstest
+
+Ett avgränsat svenskt spelprov för mobil. Tre kandidater, sex fritt fördelade frågor och en tillsättning. Skrivna provsituationer; ingen fullständig spelmotor.
+
+Öppna webbplatsen med internet och invänta **Redo för offline**. Kontrollera gärna i flygplansläge före resan. Webbläsare kan rensa lagrade filer; behåll därför en reserv. Svaren lagras bara i den egna webbläsaren. Dela eller spara resultatrapporten efter provet. Ny deltagare återställer provet efter uttrycklig bekräftelse.
+
+Ingen inloggning, backend, analysmätning, AI-tjänst eller datainsamling används under spelning. Webbhotellet hanterar vanliga sidförfrågningar; spelarnas svar skickas inte dit. Facit och testledarstöd ingår inte i detta repo.
+
+## Innehåll och filer
+
+- `content.js`: svenska ansökningar, frågor, svar, miner och kandidatbundna nyheter.
+- `engine.js`: tillstånd, frågebudget och följdfrågekontroll.
+- `app.js`, `style.css`, `index.html`: presentation och lokal sparning/export.
+- `sw.js`: samma-origins offlinecache, ingen insamling.
+- `assets/`: lokalt typsnitt, pixelporträtt och grafik. VT323 av Peter Hull används enligt medföljande SIL Open Font License. Porträtt skapade med OpenAI imagegen för detta prov; de är inte slutlig produktionsgrafik.
+
+Publicerat som statiska filer via GitHub Pages. Ingen byggtjänst eller betalprodukt behövs. Vid uppdateringar ändras cacheversionen i `sw.js` så att nytt material installeras som ett sammanhängande paket. Håll innehållsversion och sparschema kompatibla eller hantera migrering uttryckligt.
