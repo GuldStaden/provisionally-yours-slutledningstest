@@ -8,7 +8,7 @@ Ingen inloggning, backend, analysmätning, AI-tjänst eller datainsamling använ
 
 ## Innehåll och filer
 
-- `content.js`: svenska ansökningar, frågor, svar, miner och kandidatbundna nyheter.
+- `content.json`: redigerbar källa för svenska ansökningar, frågor, svar, miner och kandidatbundna nyheter. Kör `node build-content.cjs` efter ändring; det skapar webbens `content.js`.
 - `engine.js`: tillstånd, frågebudget och följdfrågekontroll.
 - `app.js`, `style.css`, `index.html`: presentation och lokal sparning/export.
 - `sw.js`: samma-origins offlinecache, ingen insamling.
