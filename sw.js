@@ -1,4 +1,4 @@
-const CACHE='py-slutledning-1.1.0';
+const CACHE='py-slutledning-1.1.1';
 const FILES=['./','./index.html','./style.css','./content.js','./engine.js','./app.js','./manifest.webmanifest','./assets/VT323-Regular.ttf','./assets/VT323-OFL.txt','./assets/portraits.webp','./assets/paper.svg','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{

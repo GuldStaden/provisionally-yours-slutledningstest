@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "role": "Departementet för transport och tillåten förflyttning",
   "questions": [
     {
@@ -43,7 +43,7 @@
         "Ledde trafikförvaltningen i elva år. Samlade fem depåers inköp i ett offentligt bolag.",
         "Behöll den olönsamma söndagsturen till bruket. Krävde samtidigt att samtliga förare skulle bära regionens gamla tjänstemössa."
       ],
-      "letter": "Ingen ska bli strandsatt för att plånboken är tom. Hos mig går sista bussen efter kvällsandakten, även sedan kyrkan stängde.",
+      "letter": "En tom plånbok ska inte hindra hemresan. Staten får inte bli ännu en buss som bara passerar.",
       "answers": {
         "depot": [
           "Ingen. Staten ska inte behöva hyra tillbaka sin egen skiftnyckel.",
@@ -101,7 +101,7 @@
         "Byggde upp ett privat bussbolag med kommunala köravtal. Sålde det strax före regionens övertagande.",
         "Lanserade samma nattlinje som familjetrygghet under en regering och som frihetsreform under nästa. Avgångarna ändrades inte."
       ],
-      "letter": "Låt utförarna tävla om uppdraget och resenärerna välja hur de lever. Jag har öppnat linjer som andra ansåg omöjliga. För det mesta behövde vi bara hitta någon som ville stå för invigningen.",
+      "letter": "Folk vill hem, inte höra ursäkter. Jag vill veta vem som tjänar på att låta dem vänta.",
       "answers": {
         "depot": [
           "Mitt gamla bolag. De behöver bara veta priset innan det blir offentligt.",
@@ -159,7 +159,7 @@
         "Öppnade den nedlagda brukslinjen med förare och resenärer som gemensamma ägare.",
         "Tog bort biljettspärrarna före förhandlingarna om taxan. Pengarna till reservdelar kom från försäljningen av spärrarna."
       ],
-      "letter": "Mitt gamla chefskontor är väntrum nu. För första gången sitter folk där utan att bli uppsagda.",
+      "letter": "Jag vill höra dem som står kvar när sista bussen gått. Direktörerna har redan fått skjuts.",
       "answers": {
         "depot": [
           "Förarna. Staten har redan betalat chefen för att köra verksamheten i botten.",
@@ -213,72 +213,72 @@
     {
       "name": "Rut Vinge",
       "role": "Infrastruktur",
-      "text": "Rut samlade vattenverken i offentlig drift och gav alla kommuner samma insyn i inköpen. När en borgmästare ville hoppa över granskningen stoppade hon även den egna partivännens beställning. Hon återinförde verkens gamla invigningsceremoni: ”Folk ska känna igen den stat de betalar för.”"
+      "text": "Rut Vinge gav alla vattenverk samma offentliga inköpsregler. Även partivänner får köa. Invigningarna följer fortfarande kyrkoåret."
     },
     {
       "name": "Nils Åker",
       "role": "Energi",
-      "text": "Nils lät bostadskvarteren ta över elbolagets laddstolpar gemensamt. Han skrotade kravet att varje reparation skulle godkännas i huvudstaden. När bolaget vägrade låna ut verktygen öppnade han dess verkstad för de lokala reparatörerna. Han strök samtidigt könskraven i yrkesutbildningen."
+      "text": "Nils Åker gav kvarteren laddstolparna och skrotade huvudstadens reparationslov. Yrkesutbildningen öppnades för alla. Verktygen släpptes ut före juristutlåtandet."
     },
     {
       "name": "Siv Brolin",
       "role": "Näringsliv",
-      "text": "Siv sålde statens mässhallar till privata utförare och bytte invigningstal när regeringen bytte majoritet. Hon avskaffade kravet på vigselbevis för att makar skulle få dela företagslån: ”Jag vill veta om de kan betala, inte vem de går hem med.” Hon erbjuder gärna en kollega en tjänst om det öppnar nästa affär."
+      "text": "Siv Brolin sålde mässhallarna och bytte invigningstal med regeringen. Företagslån kräver betalningsförmåga, inte vigselbevis. Kollegor får tjänster mot gentjänster."
     }
   ],
   "news": {
     "vera": [
       {
         "id": "v1",
-        "title": "Enad regering öppnar landets vägar",
+        "title": "MINISTRAR I KVITTOSTRID – BUSSARNA GÅR",
         "team": "Vera Laskin och Nils Åker · uppdrag 1",
-        "text": "En depåbrand hade stoppat bussarna i tre län. Vid mötet lade Laskin fram en gemensam körlista. Åker rev loss sidorna som krävde central signatur och bad depåerna starta direkt. Laskin vägrade godkänna utbetalningarna utan hela listan.",
-        "tv": "Vid bränsleutlämningen krävde de sedan varsin kvittens för samma tank. Förarna började köra i skytteltrafik mellan de två borden. Då hittade de en gammal genomfart bakom elverket. Där kunde bussarna tanka direkt och nå de avskurna orterna. Båda ministrarna vill nu få det andra bordet avvecklat.",
-        "result": "Bussarna går igen. Depåbranden är hanterad."
+        "text": "Laskin krävde kvitton. Åker rev körlistans signaturkrav.",
+        "tv": "Förarna kringgick bådas tankningsspärrar och räddade trafiken. Ministrarna kräver varandras bord avvecklade.",
+        "result": "Bussarna går igen."
       },
       {
         "id": "v2",
-        "title": "Ingen ort bortglömd i den nya planen",
+        "title": "ENIG REGERING – SEX ORTER UTAN BUSS",
         "team": "Vera Laskin och Rut Vinge · uppdrag 2, en senare dag",
-        "text": "Rut Vinge och Vera Laskin lade samman verkens leveranslistor med bussarnas omlopp. När en direktör ville ge det egna länet förtur hänvisade båda till samma turordning. Varje kommun fick samma möjlighet att kontrollera beslutet.",
-        "tv": "Ministrarna sitter kvar vid samma bord när den sista chauffören hämtat sin körlista. Båda har strukit sina egna hemorters förtur. Men det finns bara tolv fungerande bussar till arton omlopp. På sex orter väntar resenärerna fortfarande. I kvällssändningen räknas dessa som orter med ännu obruten förväntan.",
-        "result": "Trafikbristen kvarstår. Alla beställda turer kunde inte köras."
+        "text": "Vinge och Laskin strök hemorternas förtur och samordnade leveranserna.",
+        "tv": "Tolv bussar till arton omlopp. Ministrarna delar körlista; sex orter får dela besvikelsen.",
+        "result": "Byarna väntar fortfarande."
       }
     ],
     "milo": [
       {
         "id": "m1",
-        "title": "Staten och företagen förenade i ny trafikmodell",
+        "title": "AVTALSKRIG ÖPPNAR VÄGARNA",
         "team": "Milo Fered och Rut Vinge · uppdrag 1",
-        "text": "Efter depåbranden ville Fered ge tre privata bolag långa nödavtal. Vinge krävde offentliga inköp och samma villkor för alla län. De vägrade skriva under varandras beställningar. Fered kallade Vinges blanketter ett handelshinder; hon krävde att även det uttalandet diariefördes.",
-        "tv": "Bolagen började tävla om att visa att de kunde leverera innan avtalen var klara. Vinge lade varje körd tur i ett öppet register för att kunna granska ersättningen. Fered använde registret som resultatlista och fick bolagen att lägga in ännu fler turer. Bussarna kom fram. Ingen av ministrarna vill kalla det den andras system.",
-        "result": "Bussarna går igen. Depåbranden är hanterad."
+        "text": "Fered krävde privata nödavtal. Vinge vägrade skriva under.",
+        "tv": "Bolagen tävlade om att köra först. Vinges granskningsregister blev Fereds resultatlista. Trafiken räddades medan ministrarna grälade.",
+        "result": "Bussarna går igen."
       },
       {
         "id": "m2",
-        "title": "Valfriheten når även hållplatsen",
+        "title": "VALFRIHETEN VÄXER – FORDONEN SLUT",
         "team": "Milo Fered och Siv Brolin · uppdrag 2, en senare dag",
-        "text": "Fered och Brolin erbjöd företagen gemensamma skyltplatser om de lånade ut småbussar till glesbygden. De bytte utan invändningar projektets namn när en stor sponsor ville sälja det som familjepolitik. Förarkraven behölls, men kravet på makar i samma hushåll ströks ur ansökan.",
-        "tv": "Brolin hämtade fordon från en branschmässa medan Fered ringde resenärsföreningarna. De tipsade varandra om lediga förare och delade på den sista skyltplatsen. Bilarna räckte ändå inte till alla byar. På invigningen delades därför kartan i två: de anslutna orterna och de framtida kunderna.",
-        "result": "Trafikbristen kvarstår. Alla beställda turer kunde inte köras."
+        "text": "Fered och Brolin bytte reklamplatser mot småbussar och delade förarkontakter.",
+        "tv": "Samarbetet flöt. Fordonen räckte inte. Sponsorskyltarna fick plats, men flera byar får vänta på bussen.",
+        "result": "Byarna väntar fortfarande."
       }
     ],
     "tessa": [
       {
         "id": "t1",
-        "title": "Två vägar till samma nationella framgång",
+        "title": "DEPÅ TÖMD I MAKTSTRID – TRAFIKEN RÄDDAD",
         "team": "Tessa Orlov och Rut Vinge · uppdrag 1",
-        "text": "Efter depåbranden öppnade Orlov de kvarvarande verkstäderna för förarna och lät dem välja körordning. Vinge förseglade reservdelslagret tills någon tagit emot statens inventarielista. Orlov hängde listan på anslagstavlan och bad förarna skriva vad de faktiskt behövde. Vinge satte tillbaka listan i sin pärm.",
-        "tv": "Varje gång Orlov tog ut en buss krävde Vinge ett nytt inventeringsblad. Till sist tömde förarna lagret på reservdelar för att kunna visa upp en slutlig nollista. Med delarna lagade de bussarna som väntat längst. Trafiken kom igång medan ministrarna grälade om vem som hade avskaffat lagret.",
-        "result": "Bussarna går igen. Depåbranden är hanterad."
+        "text": "Orlov öppnade verkstaden. Vinge krävde inventering vid varje reservdelsuttag.",
+        "tv": "Förarna tömde lagret för en slutlig nollista. Delarna räddade trafiken. Ministrarna grälar om vem som avskaffade lagret.",
+        "result": "Bussarna går igen."
       },
       {
         "id": "t2",
-        "title": "Folket tar plats i trafikens framtid",
+        "title": "NYA HÅLLPLATSER – INGET KAN STANNA",
         "team": "Tessa Orlov och Nils Åker · uppdrag 2, en senare dag",
-        "text": "Orlov slopade ensamrätten till de kvarvarande linjerna och gav förar- och resenärskooperativen tillgång till depåerna. Åker lät samma grupper använda elverkens laddplatser. De tog tillsammans bort kravet att huvudstaden skulle godkänna varje ny hållplats.",
-        "tv": "När en depå blev utan verktyg skickade Åker över elverkets reparatörer efter en kort avstämning med Orlov. Hon lade om körningen så att de kunde följa med sista bussen hem. Men landets reservbatterier var redan slut. På fyra linjer blev de nya hållplatserna färdiga innan det fanns ett fordon som kunde stanna där.",
-        "result": "Trafikbristen kvarstår. Alla beställda turer kunde inte köras."
+        "text": "Orlov öppnade kooperativens linjer. Åker ordnade laddplatser och reparatörer.",
+        "tv": "De samordnade verktyg och körning. Batterierna var ändå slut. Fyra linjer fick hållplatser att vänta vid.",
+        "result": "Byarna väntar fortfarande."
       }
     ]
   }
