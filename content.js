@@ -1,6 +1,6 @@
 /* Genererad från content.json med node build-content.cjs. */
 const CONTENT = {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "role": "Departementet för transport och tillåten förflyttning",
   "questions": [
     {
@@ -44,7 +44,7 @@ const CONTENT = {
         "Ledde trafikförvaltningen i elva år. Samlade fem depåers inköp i ett offentligt bolag.",
         "Behöll den olönsamma söndagsturen till bruket. Krävde samtidigt att samtliga förare skulle bära regionens gamla tjänstemössa."
       ],
-      "letter": "En tom plånbok ska inte hindra hemresan. Staten får inte bli ännu en buss som bara passerar.",
+      "letter": "Alla ska behandlas lika. Att direktören har tjänstebil hindrar inte att även han kan få ett brev om den inställda bussen.",
       "answers": {
         "depot": [
           "Ingen. Staten ska inte behöva hyra tillbaka sin egen skiftnyckel.",
@@ -102,7 +102,7 @@ const CONTENT = {
         "Byggde upp ett privat bussbolag med kommunala köravtal. Sålde det strax före regionens övertagande.",
         "Lanserade samma nattlinje som familjetrygghet under en regering och som frihetsreform under nästa. Avgångarna ändrades inte."
       ],
-      "letter": "Folk vill hem, inte höra ursäkter. Jag vill veta vem som tjänar på att låta dem vänta.",
+      "letter": "Att folk står vid hållplatsen i timmar visar ett starkt kundintresse. Jag förstår inte varför vi låter dem vänta gratis.",
       "answers": {
         "depot": [
           "Mitt gamla bolag. De behöver bara veta priset innan det blir offentligt.",
@@ -160,7 +160,7 @@ const CONTENT = {
         "Öppnade den nedlagda brukslinjen med förare och resenärer som gemensamma ägare.",
         "Tog bort biljettspärrarna före förhandlingarna om taxan. Pengarna till reservdelar kom från försäljningen av spärrarna."
       ],
-      "letter": "Jag vill höra dem som står kvar när sista bussen gått. Direktörerna har redan fått skjuts.",
+      "letter": "Jag flyttar trafikledningens möten till busskön. Resenärerna får ge sina synpunkter direkt.",
       "answers": {
         "depot": [
           "Förarna. Staten har redan betalat chefen för att köra verksamheten i botten.",
@@ -282,6 +282,12 @@ const CONTENT = {
         "result": "Byarna väntar fortfarande."
       }
     ]
+  },
+  "bulletins": {
+    "tessa": {
+      "title": "DEMOKRATIN NÅDDE TRAFIKLEDNINGEN",
+      "text": "Resenärerna slog cheferna med påkar på Orlovs möte. Ministern välkomnar det ökade deltagandet."
+    }
   }
 };
 if (typeof module !== "undefined") module.exports = CONTENT;
